@@ -104,3 +104,11 @@ docker compose up -d --force-recreate
 
 > Na primeira subida com um modelo novo, ele é baixado e fica cacheado no volume
 > `whisper-model-cache` — só acontece uma vez.
+
+## Referências
+
+- [Documentação oficial do whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice)
+  — imagem, variáveis de ambiente e endpoints.
+- [Whisper ASR Guide (Vast.ai)](https://docs.vast.ai/whisper-asr-guide)
+  — guia de uso da mesma imagem, com exemplos dos endpoints `/asr` e
+  `/detect-language` e interface Swagger para testes.
